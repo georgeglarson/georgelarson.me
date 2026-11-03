@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Fracture: a 2012 Mozilla Demo, Rebuilt Into a Live Multiplayer RPG · George Larson</title>
+<title>Fracture: a 2012 Mozilla Demo, Rebuilt Into a Multiplayer RPG · George Larson</title>
 <meta name="description" content="How a legacy modernization veteran used Claude as a development partner to transform BrowserQuest into Fracture, a real-time multiplayer RPG with AI-powered NPCs, distributed tracing, and 3,161 tests." />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="fracture: legacy modernization with AI" />
-<meta property="og:description" content="BrowserQuest (2012) to a live multiplayer RPG. 3,161 tests, OpenTelemetry, AI-powered NPCs. One engineer." />
+<meta property="og:description" content="BrowserQuest (2012) to a multiplayer RPG. 3,161 tests, OpenTelemetry, AI-powered NPCs. One engineer." />
 <meta property="og:url" content="https://georgelarson.me/writing/2026-03-25-fracture-legacy-modernization/" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="fracture: legacy modernization with AI" />
-<meta name="twitter:description" content="BrowserQuest (2012) to a live multiplayer RPG. 3,161 tests, OpenTelemetry, AI-powered NPCs. One engineer." />
+<meta name="twitter:description" content="BrowserQuest (2012) to a multiplayer RPG. 3,161 tests, OpenTelemetry, AI-powered NPCs. One engineer." />
 <link rel="preload" href="/fonts/ibm-plex-serif-400.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/fonts/ibm-plex-mono-600.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="/css/site.css" />
@@ -37,14 +37,15 @@
     <p class="reveal"><a class="back" href="/writing"><span class="caret">←</span> writing</a></p>
 
     <p class="kicker reveal">Writing · 2026-03-25</p>
-    <h1 class="title reveal">Fracture: a 2012 Mozilla Demo, Rebuilt Into a Live Multiplayer RPG</h1>
-    <p class="dek reveal">Mozilla's abandoned 2012 BrowserQuest, rebuilt into a live multiplayer RPG with AI-powered NPCs, distributed tracing, and 3,161 tests.</p>
+    <h1 class="title reveal">Fracture: a 2012 Mozilla Demo, Rebuilt Into a Multiplayer RPG</h1>
+    <p class="dek reveal">Mozilla's abandoned 2012 BrowserQuest, rebuilt into a multiplayer RPG with AI-powered NPCs, distributed tracing, and 3,161 tests.</p>
 
     <div class="article-body reveal">
     <p>In 2012, Mozilla and Little Workshop released <a href="https://github.com/mozilla/BrowserQuest" target="_blank" rel="noopener">BrowserQuest</a>, an HTML5 multiplayer demo that proved browsers could handle real-time games. It was a tech demo. No types. No tests. No persistence beyond <code>localStorage</code>. No separation of concerns. One massive <code>Player</code> class doing everything from combat to inventory to chat.</p>
     <p>It served its purpose and was abandoned.</p>
     <p>I picked it up and asked a simple question: <strong>what would it take to turn this into something you'd actually ship?</strong></p>
-    <p>The answer is <a href="https://github.com/georgeglarson/Fracture" target="_blank" rel="noopener">Fracture</a>. You can <a href="https://fracture.georgelarson.me" target="_blank" rel="noopener">play it live</a>.</p>
+    <p>The answer is <a href="https://github.com/georgeglarson/Fracture" target="_blank" rel="noopener">Fracture</a>. The public server is retired now, so the screenshots here are what's left to see, along with the source.</p>
+    <div class="screenshot"><img src="town.webp" alt="The starting town, with AI-written thought bubbles over the mobs and NPCs" loading="lazy" /></div>
     <section>
     <h2>Why this project</h2>
     <p>I've spent 25 years modernizing legacy systems: manufacturing execution platforms, enterprise infrastructure, database tuning, security hardening. Python, Go, Rust, C#, PHP, TypeScript, Bash, Perl. Whatever the system was written in, the work was the same: understand what exists, establish contracts, decompose responsibilities, add observability, write tests, and ship without breaking what already works.</p>
@@ -118,6 +119,7 @@ const span = tracer.startSpan('storage.saveCharacter');
 const span = tracer.startSpan('ai.venice');</code></pre></div>
     <p>Logs and traces are correlated. Every log line carries a <code>trace_id</code> and <code>span_id</code>. The whole stack ships to a self-hosted SigNoz instance backed by ClickHouse, with public Grafana dashboards for portfolio visitors.</p>
     <p>This is the same OTel + Pino + SigNoz stack used in production microservices. I just applied it to a game server.</p>
+    <div class="screenshot"><img src="grafana.webp" alt="Grafana dashboard for the game server" loading="lazy" /></div>
     </section>
 
     <section>
@@ -131,6 +133,7 @@ const span = tracer.startSpan('ai.venice');</code></pre></div>
       <li><strong>Entity thoughts:</strong> Mobs display visible AI-generated thought bubbles. Rats think about cheese. Skeletons scheme about revenge. 25% AI-generated, 75% template-based, refreshed on a 5-minute cycle.</li>
       <li><strong>Narrator system:</strong> Zone-specific narrative voices describe events with unique vocabularies. Deaths are mourned. Achievements are celebrated. Voice synthesis via Fish Audio TTS.</li>
       <li><strong>Graceful degradation:</strong> If Venice goes down, the game keeps running with static fallbacks. AI enhances the experience; it never blocks it. Circuit breaker opens after 5 failures, recovers automatically.</li>
+    <div class="screenshot"><img src="npc-convo.webp" alt="An NPC greeting the player by name, with dialogue from Venice AI" loading="lazy" /></div>
     </ul>
     </section>
 
@@ -149,6 +152,7 @@ const span = tracer.startSpan('ai.venice');</code></pre></div>
       </tbody>
     </table>
     <p>~215 TypeScript source files. 280 including tests. 105 WebSocket message types. 50 levels, 7 zones, 6 roaming bosses, a nemesis system where mobs track grudges and power up against players who've killed them before.</p>
+    <div class="screenshot"><img src="TUI.webp" alt="Nethack-style terminal debugger for inspecting the running server" loading="lazy" /></div>
     </section>
 
     <section>
@@ -163,9 +167,9 @@ const span = tracer.startSpan('ai.venice');</code></pre></div>
     </section>
 
     <section>
-    <h2>Try it</h2>
-    <p><strong>Play:</strong> <a href="https://fracture.georgelarson.me" target="_blank" rel="noopener">fracture.georgelarson.me</a> <strong>Code:</strong> <a href="https://github.com/georgeglarson/Fracture" target="_blank" rel="noopener">github.com/georgeglarson/Fracture</a></p>
-    <p>The game runs 24/7 on a real server with real observability. Walk around, fight mobs, read their thoughts, talk to NPCs. Everything you see (the combat, the AI dialogue, the persistence, the spatial partitioning) is the result of applying boring enterprise modernization patterns to a fun problem.</p>
+    <h2>The code</h2>
+    <p><strong>Code:</strong> <a href="https://github.com/georgeglarson/Fracture" target="_blank" rel="noopener">github.com/georgeglarson/Fracture</a></p>
+    <p>The game ran on a real server with real observability until I retired it in November 2026. Everything in these screenshots (the combat, the AI dialogue, the persistence, the spatial partitioning) is the result of applying boring enterprise modernization patterns to a fun problem.</p>
     <p>That's the whole point. The strategies transfer. The methodology scales. AI just makes it possible to do it alone.</p>
     </section>
     </div>

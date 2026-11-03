@@ -77,7 +77,7 @@ Network tooling (Rust, Go)
 - netgrep: a modern ngrep replacement with TCP stream reassembly, TLS decryption, HTTP/2 and DNS parsing, and an interactive terminal UI. termshark: modernized terminal UI for Wireshark/tshark. wiregraph: GPU-rendered live network-topology visualizer.
 
 Fracture (TypeScript)
-- Modernizes Mozilla's 2012 BrowserQuest into a contemporary multiplayer architecture. Live demo at fracture.georgelarson.me.
+- Modernizes Mozilla's 2012 BrowserQuest into a contemporary multiplayer architecture. Case study at georgelarson.me/fracture.
 
 Venice AI SDKs (TypeScript/PHP, archived 2026)
 - Published the venice-dev-tools npm SDK for the Venice API.

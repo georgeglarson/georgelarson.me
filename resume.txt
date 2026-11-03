@@ -75,7 +75,7 @@ LLM Showdown (2026)
 
 Fracture (2 stars, TypeScript), Modernization Case Study (2026)
 - Modernizes Mozilla's 2012 BrowserQuest into a contemporary multiplayer architecture with eight integrated AI services: RAG, semantic search, agent-driven triage, and content moderation.
-- Live demo at fracture.georgelarson.me. The case study itself is the deliverable: how to take a frozen reference codebase from a major vendor and bring it forward without rewriting from scratch.
+- Screenshots and writeup at georgelarson.me/fracture. The case study itself is the deliverable: how to take a frozen reference codebase from a major vendor and bring it forward without rewriting from scratch.
 
 nullclaw + ironclaw, Agent Mesh (Zig + Rust, 2026)
 - nullclaw: public-facing AI concierge ("Nully") on a hardened perimeter box. Tiered inference (Haiku for conversational triage, Sonnet for code analysis). Ran a full self-hosted comms stack (Ergo IRC, gamja web client, Cloudflare-proxied WebSocket, Let's Encrypt TLS) before transitioning to a static-site origin.

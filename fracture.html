@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fracture · George Larson</title>
-<meta name="description" content="A 2012 Mozilla BrowserQuest demo rebuilt into a live multiplayer game that runs today, with 3,161 passing tests behind it.">
+<meta name="description" content="A 2012 Mozilla BrowserQuest demo rebuilt into a multiplayer game on a current stack, with 3,161 passing tests behind it.">
 
 <link rel="icon" href="/favicon.svg">
 
 <meta property="og:type" content="article">
 <meta property="og:title" content="Fracture · George Larson">
-<meta property="og:description" content="A 2012 Mozilla BrowserQuest demo rebuilt into a live multiplayer game that runs today, with 3,161 passing tests behind it.">
+<meta property="og:description" content="A 2012 Mozilla BrowserQuest demo rebuilt into a multiplayer game on a current stack, with 3,161 passing tests behind it.">
 <meta property="og:url" content="https://georgelarson.me/fracture">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Fracture · George Larson">
-<meta name="twitter:description" content="A 2012 Mozilla BrowserQuest demo rebuilt into a live multiplayer game that runs today, with 3,161 passing tests behind it.">
+<meta name="twitter:description" content="A 2012 Mozilla BrowserQuest demo rebuilt into a multiplayer game on a current stack, with 3,161 passing tests behind it.">
 
 <link rel="preload" href="/fonts/ibm-plex-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/ibm-plex-mono-600.woff2" as="font" type="font/woff2" crossorigin>
@@ -57,8 +57,7 @@
       <div class="prose">
         <p>Legacy modernization is judged on what holds up after the demo. A rewrite that loses the
         original's working multiplayer core is a regression dressed as progress. The goal was a
-        running game on a current stack with a test wall thick enough to change things without fear,
-        not a screenshot.</p>
+        running game on a current stack with a test wall thick enough to change things without fear.</p>
       </div>
     </section>
 
@@ -75,15 +74,28 @@
     <section class="block reveal">
       <h2 class="label">The outcome</h2>
       <div class="prose">
-        <p>Playable right now at
-        <a class="lnk" href="https://fracture.georgelarson.me">fracture.georgelarson.me</a>, with
-        3,161 passing tests behind it. A fourteen-year-old demo that runs as a live game today, and a
-        codebase you can keep building on.</p>
+        <p>A fourteen-year-old demo became a multiplayer game that ran on a public server, with 3,161
+        passing tests behind it and a codebase you can keep building on. The public server was retired
+        in November 2026, so these screenshots are from when it was running.</p>
       </div>
       <p class="sources">
-        <a href="https://fracture.georgelarson.me">play it</a> ·
-        <a href="https://github.com/georgeglarson/Fracture">source</a>
+        <a href="https://github.com/georgeglarson/Fracture">source</a> ·
+        <a href="/writing/2026-03-25-fracture-legacy-modernization/">full writeup</a>
       </p>
+    </section>
+
+    <section class="block reveal">
+      <h2 class="label">Screenshots</h2>
+      <div class="prose article-body">
+        <p>The starting town, with AI-written thought bubbles over the mobs and NPCs.</p>
+        <div class="screenshot"><img src="/writing/2026-03-25-fracture-legacy-modernization/town.webp" alt="The starting town, with thought bubbles over mobs and NPCs" loading="lazy"></div>
+        <p>An NPC greeting the player by name, with dialogue from Venice AI.</p>
+        <div class="screenshot"><img src="/writing/2026-03-25-fracture-legacy-modernization/npc-convo.webp" alt="An NPC greeting the player by name" loading="lazy"></div>
+        <p>Grafana on the game server: no errors and 2.2 ms median latency over that hour.</p>
+        <div class="screenshot"><img src="/writing/2026-03-25-fracture-legacy-modernization/grafana.webp" alt="Grafana dashboard for the game server" loading="lazy"></div>
+        <p>The terminal debugger for inspecting the running server.</p>
+        <div class="screenshot"><img src="/writing/2026-03-25-fracture-legacy-modernization/TUI.webp" alt="Terminal debugger showing the world map, stats and log stream" loading="lazy"></div>
+      </div>
     </section>
 
   </article>
