@@ -117,8 +117,6 @@ The model wrote the code. Here's what I did:
 
 This is what using AI well actually looks like. 25 years of knowing what good architecture looks like, then directing an AI to produce it across six languages in one pass. The model is fast. The judgment is mine.
 
-## try it
+## the code
 
-All five backend exercises run as live panels in the dashboard. Visit [codetest.georgelarson.me](https://codetest.georgelarson.me).
-
-Source code: [GitHub](https://github.com/georgeglarson/codetest).
+The dashboard isn't hosted anymore. The source code is on [GitHub](https://github.com/georgeglarson/codetest).

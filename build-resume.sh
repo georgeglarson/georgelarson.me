@@ -24,6 +24,8 @@ awk '
 ' "$src" > "$md"
 
 cat > "$css" <<'CSS'
+@page { size: Letter; margin: 11mm 14mm; }
+html { zoom: 0.724; } /* matches the type size of the earlier wkhtmltopdf output */
 body { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 10pt; line-height: 1.26; color: #1a1a1a; }
 h1 { font-size: 19pt; margin: 0 0 1px 0; letter-spacing: 0.5px; }
 h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: 1px; border-bottom: 1px solid #999; padding-bottom: 2px; margin: 11px 0 4px 0; }
@@ -33,7 +35,9 @@ p { margin: 1.5px 0; }
 CSS
 
 pandoc "$md" --from markdown+autolink_bare_uris --to html5 --standalone --metadata title="" --css "$css" -o "$html"
-wkhtmltopdf --quiet --enable-local-file-access \
-  --margin-top 11mm --margin-bottom 11mm --margin-left 14mm --margin-right 14mm \
-  --page-size Letter "$html" "$out"
+# Chrome, because Fedora's wkhtmltopdf ignores its scaling flags and shrinks the page to about a third.
+profile="$(mktemp -d)"
+trap 'rm -rf "$md" "$html" "$css" "$profile"' EXIT
+google-chrome --headless --disable-gpu --no-pdf-header-footer --user-data-dir="$profile" \
+  --print-to-pdf="$out" "file://$html" 2>/dev/null
 echo "built: $out"

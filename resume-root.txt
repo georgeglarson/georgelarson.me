@@ -42,7 +42,7 @@ Twenty-nine merged pull requests across twelve projects; every entry links a mer
 Selected systems projects
 - Agent Canvas extensions (JavaScript, OpenHands): subagent-call monitor and LLM-usage explorer for the OpenHands agent stack.
 - llm-showdown: evaluation rig benchmarking coding models with an iterative agent loop; publishes per-round results.
-- Fracture (TypeScript): modernizes Mozilla's 2012 BrowserQuest into a contemporary multiplayer architecture with eight integrated AI services; live demo at fracture.georgelarson.me.
+- Fracture (TypeScript): modernizes Mozilla's 2012 BrowserQuest into a contemporary multiplayer architecture with eight integrated AI services; case study at georgelarson.me/fracture.
 - pgh-hospital-prices (Go): what Pittsburgh hospitals charge for the same procedure, over the federal price-transparency files; public dashboard at prices.georgelarson.me.
 - netgrep (Rust), termshark (Go), wiregraph (Rust): network-capture and analysis tooling.
 

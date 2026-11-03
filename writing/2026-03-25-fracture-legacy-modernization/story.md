@@ -1,13 +1,13 @@
 ---
-title: "Fracture: a 2012 Mozilla Demo, Rebuilt Into a Live Multiplayer RPG"
+title: "Fracture: a 2012 Mozilla Demo, Rebuilt Into a Multiplayer RPG"
 slug: 2026-03-25-fracture-legacy-modernization
 date: 2026-03-25
 description: "How a legacy modernization veteran used Claude as a development partner to transform BrowserQuest into Fracture, a real-time multiplayer RPG with AI-powered NPCs, distributed tracing, and 3,161 tests."
 tags: ai, gamedev, typescript, legacy
 og_title: "fracture: legacy modernization with AI"
-og_description: "BrowserQuest (2012) to a live multiplayer RPG. 3,161 tests, OpenTelemetry, AI-powered NPCs. One engineer."
+og_description: "BrowserQuest (2012) to a multiplayer RPG. 3,161 tests, OpenTelemetry, AI-powered NPCs. One engineer."
 cover_image:
-lead: "Mozilla's abandoned 2012 BrowserQuest, rebuilt into a live multiplayer RPG with AI-powered NPCs, distributed tracing, and 3,161 tests."
+lead: "Mozilla's abandoned 2012 BrowserQuest, rebuilt into a multiplayer RPG with AI-powered NPCs, distributed tracing, and 3,161 tests."
 ---
 
 <!-- social:mastodon -->
@@ -46,7 +46,9 @@ It served its purpose and was abandoned.
 
 I picked it up and asked a simple question: **what would it take to turn this into something you'd actually ship?**
 
-The answer is [Fracture](https://github.com/georgeglarson/Fracture). You can [play it live](https://fracture.georgelarson.me).
+The answer is [Fracture](https://github.com/georgeglarson/Fracture). The public server is retired now, so the screenshots here are what's left to see, along with the source.
+
+![The starting town, with AI-written thought bubbles over the mobs and NPCs](town.webp)
 
 ## Why this project
 
@@ -143,6 +145,8 @@ Logs and traces are correlated. Every log line carries a `trace_id` and `span_id
 
 This is the same OTel + Pino + SigNoz stack used in production microservices. I just applied it to a game server.
 
+![Grafana dashboard for the game server](grafana.webp)
+
 ## Where AI changed the game
 
 Claude was a development partner throughout this project.
@@ -160,6 +164,8 @@ AI didn't make those calls; 25 years of experience did. But AI let me *execute* 
 - **Narrator system:** Zone-specific narrative voices describe events with unique vocabularies. Deaths are mourned. Achievements are celebrated. Voice synthesis via Fish Audio TTS.
 - **Graceful degradation:** If Venice goes down, the game keeps running with static fallbacks. AI enhances the experience; it never blocks it. Circuit breaker opens after 5 failures, recovers automatically.
 
+![An NPC greeting the player by name, with dialogue from Venice AI](npc-convo.webp)
+
 ## The stack
 
 | Layer         | Technology                                       |
@@ -174,6 +180,8 @@ AI didn't make those calls; 25 years of experience did. But AI let me *execute* 
 
 ~215 TypeScript source files. 280 including tests. 105 WebSocket message types. 50 levels, 7 zones, 6 roaming bosses, a nemesis system where mobs track grudges and power up against players who've killed them before.
 
+![Nethack-style terminal debugger for inspecting the running server](TUI.webp)
+
 ## What I'd tell someone doing this at work
 
 Legacy modernization with AI follows the same rules as legacy modernization without it:
@@ -183,12 +191,11 @@ Legacy modernization with AI follows the same rules as legacy modernization with
 3. **AI amplifies your judgment, not replaces it.** If you don't want SRP patterns, AI may not suggest it. If you do know what you want, AI will help you implement it 10x faster.
 4. **Observability is not a luxury.** Structured logging and tracing aren't just for microservices; they're for anything you plan to operate.
 
-## Try it
+## The code
 
-**Play:** [fracture.georgelarson.me](https://fracture.georgelarson.me)
 **Code:** [github.com/georgeglarson/Fracture](https://github.com/georgeglarson/Fracture)
 
-The game runs 24/7 on a real server with real observability. Walk around, fight mobs, read their thoughts, talk to NPCs. Everything you see (the combat, the AI dialogue, the persistence, the spatial partitioning) is the result of applying boring enterprise modernization patterns to a fun problem.
+The game ran on a real server with real observability until I retired it in November 2026. Everything in these screenshots (the combat, the AI dialogue, the persistence, the spatial partitioning) is the result of applying boring enterprise modernization patterns to a fun problem.
 
 That's the whole point. The strategies transfer. The methodology scales.
 AI just makes it possible to do it alone.
