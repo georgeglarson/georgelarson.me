@@ -9,8 +9,8 @@ GitHub: https://github.com/georgeglarson
 LinkedIn: https://www.linkedin.com/in/georgelarson
 
 SUMMARY
-_Updated 2026-08_
-Twenty-nine merged pull requests across twelve open-source projects, twenty-six of them since June 2026. Twenty-one landed in the OpenHands ecosystem: the app, the software-agent SDK, Agent Canvas, the docs, and the typescript client. OpenHands named me an Active Contributor in August 2026, a community tier carrying priority PR review at maintainer level and issue-triage access, granted after the project reviewed my work across its repos. Listed in the official contributor directory at champions.hub.openhands.dev, whose README names me among its recently active contributors.
+_Updated 2026-12_
+Thirty-four merged pull requests across fourteen open-source projects, thirty-one of them since June 2026. Twenty-four landed in the OpenHands ecosystem: the app, the software-agent SDK, Agent Canvas, the docs, and the typescript client. OpenHands named me an Active Contributor in August 2026, a community tier carrying priority PR review at maintainer level and issue-triage access, granted after the project reviewed my work across its repos. Listed in the official contributor directory at champions.hub.openhands.dev, whose README names me among its recently active contributors.
 
 Behind the contribution run: 25 years building and operating production software. Director of Technology for a mid-size manufacturer, senior engineer and manager at a medical-billing startup that scaled to national reach, software engineer at Sony Electronics. Production AI inside the business since 2023, agent and LLM infrastructure since: MCP servers, multi-provider model routing with tiered fallback, eval gates, RAG where the payoff is real.
 
@@ -70,7 +70,7 @@ SYSTEMS PROJECTS
 
 WORK EXPERIENCE
 
-Senior Software Engineer & Director of Technology, FM Expressions (2018 to April 2026)
+Senior Software Engineer & Director of Technology, FM Expressions (2018 to March 2026)
 - Built and ran the software and infrastructure stack for a mid-size manufacturer serving ecommerce channels, hands-on across the codebase while owning technology strategy.
 - Shipped production AI inside the business from 2023: a customer-facing DALL-E design assistant for custom heat transfers, an OpenAI/Pythagora code-generation tool on MongoDB, an AI knowledge platform (wiki.fmx.ink), a customer-service AI/BI integration, and a Python/FastAPI templating system bridging the Fanatics and VivX vendor pipelines.
 - Improved database performance 93% and drove critical systems to 99% uptime; cut MySQL slow-query volume 96% to accelerate incident response.

@@ -8,8 +8,8 @@ GitHub: https://github.com/georgeglarson
 LinkedIn: https://www.linkedin.com/in/georgelarson
 
 SUMMARY
-_Updated 2026-09_
-Director of Technology with 25+ years building and operating software, infrastructure, and manufacturing systems. I have led teams at Sony Electronics, scaled a medical billing startup to national reach, programmed PLCs on production lines, and directed technology for a mid-size manufacturer. I do Linux platforms, DevOps automation, ecommerce, and security programs. I stay close to the keyboard even when the job is strategic. I build AI tooling that actually ships: multi-agent infrastructure, MCP servers, model-routing pipelines, and a personal review methodology with twenty-nine fixes merged upstream across a dozen projects, twenty-one of them in the OpenHands ecosystem, which named me an Active Contributor in August 2026.
+_Updated 2026-12_
+Director of Technology with 25+ years building and operating software, infrastructure, and manufacturing systems. I have led teams at Sony Electronics, scaled a medical billing startup to national reach, programmed PLCs on production lines, and directed technology for a mid-size manufacturer. I do Linux platforms, DevOps automation, ecommerce, and security programs. I stay close to the keyboard even when the job is strategic. I build AI tooling that actually ships: multi-agent infrastructure, MCP servers, model-routing pipelines, and a personal review methodology with thirty-four fixes merged upstream across fourteen projects, twenty-four of them in the OpenHands ecosystem, which named me an Active Contributor in August 2026.
 
 CORE STRENGTHS
 Software Development and Engineering
@@ -35,7 +35,7 @@ Data Engineering and Automation
 OPEN SOURCE PROJECTS
 
 Recent Upstream Contributions
-Twenty-nine merged pull requests across twelve projects, twenty-six of them since June 2026. Every entry links a merged PR at georgelarson.me/contributions.
+Thirty-four merged pull requests across fourteen projects, thirty-one of them since June 2026. Every entry links a merged PR at georgelarson.me/contributions.
 
 Merged, OpenHands ecosystem (21; named an Active Contributor, August 2026)
 - OpenHands app (12): context-window usage meter, usage drawer, and manual compaction (#16311, #16534); the Linux desktop installer build (#16656); SIGHUP handling across all three dev launchers (#16239, #16279, #16280); the ACP credentials banner driven by the secret store (#16145); cloud provider picker following the pagination cursor (#16758); the LLM-switching toggle and active-model stamp (#16441, #16439); mock-LLM end-to-end shutdown (#16152); runtime state ignored at the .tmp/ root (#16272).
@@ -103,7 +103,7 @@ Agent Canvas extensions (JavaScript, OpenHands, 2026)
 - Two Canvas Extensions for the OpenHands agent stack: agent-canvas-subagent-monitor watches parallel task-tool subagent calls in a live conversation; agent-canvas-usage-explorer makes recorded LLM usage inspectable across runs.
 
 WORK EXPERIENCE
-Director of Technology, FM Expressions (2018 to April 2026)
+Director of Technology, FM Expressions (2018 to March 2026)
 - Led technology strategy for a mid-size manufacturing company serving ecommerce channels.
 - Absorbed the infrastructure team and its full stack when the role was eliminated during a downturn, running technology and infrastructure together with no added headcount.
 - Shipped production AI inside the business from 2023: a customer-facing DALL-E design assistant for custom heat transfers, an OpenAI/Pythagora code-generation tool on MongoDB, an AI knowledge platform (wiki.fmx.ink), a customer-service AI/BI integration, and a Python/FastAPI templating system bridging the Fanatics and VivX vendor pipelines.

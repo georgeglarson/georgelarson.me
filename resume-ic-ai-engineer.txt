@@ -9,7 +9,7 @@ GitHub: https://github.com/georgeglarson
 LinkedIn: https://www.linkedin.com/in/georgelarson
 
 SUMMARY
-Software engineer with 25+ years building and shipping production systems, working in production AI since 2023, first inside a manufacturing business and now across agent and LLM infrastructure: multi-provider model routing with tiered fallback, eval gates that catch regressions before they ship, and agent orchestration over MCP, agent-to-agent mesh, and RAG. Earlier work scaled a medical-billing platform to national volume and designed its EDI, payer-portal, and recovery-analytics layers. Twenty-nine fixes merged upstream across a dozen projects, twenty-one in the OpenHands ecosystem, which named me an Active Contributor in August 2026.
+Software engineer with 25+ years building and shipping production systems, working in production AI since 2023, first inside a manufacturing business and now across agent and LLM infrastructure: multi-provider model routing with tiered fallback, eval gates that catch regressions before they ship, and agent orchestration over MCP, agent-to-agent mesh, and RAG. Earlier work scaled a medical-billing platform to national volume and designed its EDI, payer-portal, and recovery-analytics layers. Thirty-four fixes merged upstream across fourteen projects, twenty-four in the OpenHands ecosystem, which named me an Active Contributor in August 2026.
 
 CORE STRENGTHS
 
@@ -88,7 +88,7 @@ Systems projects (creator / maintainer)
 
 WORK EXPERIENCE
 
-Senior Software Engineer & Director of Technology, FM Expressions (2018 to April 2026)
+Senior Software Engineer & Director of Technology, FM Expressions (2018 to March 2026)
 - Built and ran the software and infrastructure stack for a mid-size manufacturer serving ecommerce channels, hands-on across the codebase while owning technology strategy.
 - Shipped production AI inside the business from 2023: a customer-facing DALL-E design assistant for custom heat transfers, an OpenAI/Pythagora code-generation tool on MongoDB, an AI knowledge platform (wiki.fmx.ink), a customer-service AI/BI integration, and a Python/FastAPI templating system bridging the Fanatics and VivX vendor pipelines.
 - Improved database performance 93% and drove critical systems to 99% uptime; cut MySQL slow-query volume 96% to accelerate incident response.

@@ -238,7 +238,7 @@
     "url": "https://github.com/OpenHands/OpenHands/pull/16415"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "2026-09-26T02:04:45Z",
     "createdAt": "2026-08-08T11:30:17Z",
     "isDraft": false,
     "number": 16426,
@@ -246,8 +246,8 @@
       "name": "OpenHands",
       "nameWithOwner": "OpenHands/OpenHands"
     },
-    "state": "open",
-    "status": "open",
+    "state": "merged",
+    "status": "merged",
     "title": "feat(settings): bulk-add provider models as LLM profiles",
     "url": "https://github.com/OpenHands/OpenHands/pull/16426"
   },
@@ -308,7 +308,7 @@
     "url": "https://github.com/OpenHands/OpenHands/pull/16534"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "2026-09-02T19:25:47Z",
     "createdAt": "2026-08-13T19:32:24Z",
     "isDraft": false,
     "number": 16600,
@@ -316,9 +316,9 @@
       "name": "OpenHands",
       "nameWithOwner": "OpenHands/OpenHands"
     },
-    "state": "open",
-    "status": "open",
-    "title": "feat(conversation-panel): user-applied conversation tags, tag filter bar, collapsible tag UI",
+    "state": "merged",
+    "status": "merged",
+    "title": "feat(conversation-panel): add conversation tags and filtering",
     "url": "https://github.com/OpenHands/OpenHands/pull/16600"
   },
   {
@@ -334,6 +334,48 @@
     "status": "merged",
     "title": "feat: add linux desktop installer build (CI + deb maintainer fix)",
     "url": "https://github.com/OpenHands/OpenHands/pull/16656"
+  },
+  {
+    "closedAt": "2026-08-23T15:27:47Z",
+    "createdAt": "2026-08-20T19:11:45Z",
+    "isDraft": false,
+    "number": 16758,
+    "repository": {
+      "name": "OpenHands",
+      "nameWithOwner": "OpenHands/OpenHands"
+    },
+    "state": "merged",
+    "status": "merged",
+    "title": "fix(providers): follow next_page_id so cloud picks surface past the default page size",
+    "url": "https://github.com/OpenHands/OpenHands/pull/16758"
+  },
+  {
+    "closedAt": "",
+    "createdAt": "2026-08-28T15:05:03Z",
+    "isDraft": false,
+    "number": 16994,
+    "repository": {
+      "name": "OpenHands",
+      "nameWithOwner": "OpenHands/OpenHands"
+    },
+    "state": "open",
+    "status": "open",
+    "title": "ci: grant contents: write to the release-ready caller",
+    "url": "https://github.com/OpenHands/OpenHands/pull/16994"
+  },
+  {
+    "closedAt": "2026-09-09T07:38:14Z",
+    "createdAt": "2026-08-30T00:35:19Z",
+    "isDraft": false,
+    "number": 17009,
+    "repository": {
+      "name": "OpenHands",
+      "nameWithOwner": "OpenHands/OpenHands"
+    },
+    "state": "merged",
+    "status": "merged",
+    "title": "chore: require Node 24 for agent canvas",
+    "url": "https://github.com/OpenHands/OpenHands/pull/17009"
   },
   {
     "closedAt": "2026-07-11T15:37:11Z",
@@ -392,7 +434,63 @@
     "url": "https://github.com/OpenHands/agent-canvas/pull/1844"
   },
   {
-    "closedAt": "2026-07-30T14:23:01Z",
+    "closedAt": "2026-08-24T02:30:39Z",
+    "createdAt": "2026-08-23T22:07:48Z",
+    "isDraft": false,
+    "number": 750,
+    "repository": {
+      "name": "docs",
+      "nameWithOwner": "OpenHands/docs"
+    },
+    "state": "merged",
+    "status": "merged",
+    "title": "docs: document issue triage and the ready-for-dev gate",
+    "url": "https://github.com/OpenHands/docs/pull/750"
+  },
+  {
+    "closedAt": "",
+    "createdAt": "2026-08-24T20:58:23Z",
+    "isDraft": false,
+    "number": 757,
+    "repository": {
+      "name": "docs",
+      "nameWithOwner": "OpenHands/docs"
+    },
+    "state": "open",
+    "status": "open",
+    "title": "docs(sdk): document the offline prompt token composition report",
+    "url": "https://github.com/OpenHands/docs/pull/757"
+  },
+  {
+    "closedAt": "",
+    "createdAt": "2026-08-26T11:06:04Z",
+    "isDraft": false,
+    "number": 761,
+    "repository": {
+      "name": "docs",
+      "nameWithOwner": "OpenHands/docs"
+    },
+    "state": "open",
+    "status": "open",
+    "title": "docs(sdk): explain per-task LLM profile selection",
+    "url": "https://github.com/OpenHands/docs/pull/761"
+  },
+  {
+    "closedAt": "",
+    "createdAt": "2026-08-30T22:14:00Z",
+    "isDraft": false,
+    "number": 771,
+    "repository": {
+      "name": "docs",
+      "nameWithOwner": "OpenHands/docs"
+    },
+    "state": "open",
+    "status": "open",
+    "title": "docs(sdk): describe structured MCP results",
+    "url": "https://github.com/OpenHands/docs/pull/771"
+  },
+  {
+    "closedAt": "2026-07-30T14:23:00Z",
     "createdAt": "2026-07-18T14:31:00Z",
     "isDraft": false,
     "number": 4150,
@@ -420,9 +518,9 @@
     "url": "https://github.com/OpenHands/software-agent-sdk/pull/4482"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-08-16T20:49:55Z",
-    "isDraft": true,
+    "isDraft": false,
     "number": 4510,
     "repository": {
       "name": "software-agent-sdk",
@@ -462,9 +560,9 @@
     "url": "https://github.com/OpenHands/software-agent-sdk/pull/4536"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-08-20T10:45:01Z",
-    "isDraft": true,
+    "isDraft": false,
     "number": 4557,
     "repository": {
       "name": "software-agent-sdk",
@@ -474,6 +572,90 @@
     "status": "open",
     "title": "feat(sdk): enforce disabled_agents deny-list at sub-agent spawn time",
     "url": "https://github.com/OpenHands/software-agent-sdk/pull/4557"
+  },
+  {
+    "closedAt": "",
+    "createdAt": "2026-08-21T00:51:54Z",
+    "isDraft": false,
+    "number": 4565,
+    "repository": {
+      "name": "software-agent-sdk",
+      "nameWithOwner": "OpenHands/software-agent-sdk"
+    },
+    "state": "open",
+    "status": "open",
+    "title": "test(integration): cover triggered skill and path-rule content across condensation",
+    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4565"
+  },
+  {
+    "closedAt": "",
+    "createdAt": "2026-08-24T20:59:01Z",
+    "isDraft": false,
+    "number": 4623,
+    "repository": {
+      "name": "software-agent-sdk",
+      "nameWithOwner": "OpenHands/software-agent-sdk"
+    },
+    "state": "open",
+    "status": "open",
+    "title": "feat(sdk): add offline prompt token composition report",
+    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4623"
+  },
+  {
+    "closedAt": "",
+    "createdAt": "2026-08-30T21:22:36Z",
+    "isDraft": false,
+    "number": 4775,
+    "repository": {
+      "name": "software-agent-sdk",
+      "nameWithOwner": "OpenHands/software-agent-sdk"
+    },
+    "state": "open",
+    "status": "open",
+    "title": "feat(sdk): preserve structured MCP result data",
+    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4775"
+  },
+  {
+    "closedAt": "2026-09-02T14:38:35Z",
+    "createdAt": "2026-08-31T16:53:40Z",
+    "isDraft": false,
+    "number": 4796,
+    "repository": {
+      "name": "software-agent-sdk",
+      "nameWithOwner": "OpenHands/software-agent-sdk"
+    },
+    "state": "closed",
+    "status": "closed",
+    "title": "fix(ci): stop the endpoint audit failing every fork PR",
+    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4796"
+  },
+  {
+    "closedAt": "2026-10-14T20:23:38Z",
+    "createdAt": "2026-08-31T17:35:18Z",
+    "isDraft": false,
+    "number": 4799,
+    "repository": {
+      "name": "software-agent-sdk",
+      "nameWithOwner": "OpenHands/software-agent-sdk"
+    },
+    "state": "closed",
+    "status": "closed",
+    "title": "fix(events): use the WebSocket global and drop the ws dependency",
+    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4799"
+  },
+  {
+    "closedAt": "2026-08-28T21:16:23Z",
+    "createdAt": "2026-08-28T15:04:56Z",
+    "isDraft": false,
+    "number": 364,
+    "repository": {
+      "name": "typescript-client",
+      "nameWithOwner": "OpenHands/typescript-client"
+    },
+    "state": "merged",
+    "status": "merged",
+    "title": "ci: grant contents: write to the release-ready caller",
+    "url": "https://github.com/OpenHands/typescript-client/pull/364"
   },
   {
     "closedAt": "2026-03-03T16:39:48Z",
@@ -504,7 +686,7 @@
     "url": "https://github.com/WPBuddy/largo/pull/164"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-07-03T19:57:38Z",
     "isDraft": false,
     "number": 1751,
@@ -546,7 +728,7 @@
     "url": "https://github.com/anomalyco/opencode/pull/4715"
   },
   {
-    "closedAt": "2025-11-26T05:40:53Z",
+    "closedAt": "2025-11-26T05:40:52Z",
     "createdAt": "2025-11-25T19:12:01Z",
     "isDraft": false,
     "number": 4748,
@@ -602,6 +784,34 @@
     "url": "https://github.com/anomalyco/opencode/pull/25141"
   },
   {
+    "closedAt": "2026-09-20T22:12:04Z",
+    "createdAt": "2026-08-20T16:53:41Z",
+    "isDraft": false,
+    "number": 43684,
+    "repository": {
+      "name": "opencode",
+      "nameWithOwner": "anomalyco/opencode"
+    },
+    "state": "closed",
+    "status": "closed",
+    "title": "fix(mcp): truncate tool names exceeding 64-char provider limit",
+    "url": "https://github.com/anomalyco/opencode/pull/43684"
+  },
+  {
+    "closedAt": "2026-09-20T22:12:26Z",
+    "createdAt": "2026-08-20T16:53:43Z",
+    "isDraft": false,
+    "number": 43685,
+    "repository": {
+      "name": "opencode",
+      "nameWithOwner": "anomalyco/opencode"
+    },
+    "state": "closed",
+    "status": "closed",
+    "title": "feat(opencode): configurable timeout for task tool",
+    "url": "https://github.com/anomalyco/opencode/pull/43685"
+  },
+  {
     "closedAt": "2026-03-05T19:11:43Z",
     "createdAt": "2025-11-24T19:31:09Z",
     "isDraft": false,
@@ -644,7 +854,7 @@
     "url": "https://github.com/charmbracelet/crush/pull/1508"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-04-29T06:46:32Z",
     "isDraft": false,
     "number": 2749,
@@ -658,7 +868,7 @@
     "url": "https://github.com/charmbracelet/crush/pull/2749"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-04-29T07:01:35Z",
     "isDraft": false,
     "number": 2750,
@@ -670,6 +880,20 @@
     "status": "open",
     "title": "fix(lsp): score-based client selection so catch-all LSPs don't steal files",
     "url": "https://github.com/charmbracelet/crush/pull/2750"
+  },
+  {
+    "closedAt": "2026-11-23T14:39:58Z",
+    "createdAt": "2026-11-21T17:36:58Z",
+    "isDraft": false,
+    "number": 4765,
+    "repository": {
+      "name": "changedetection.io",
+      "nameWithOwner": "dgtlmoon/changedetection.io"
+    },
+    "state": "merged",
+    "status": "merged",
+    "title": "API - Import - dedupe no longer fails with 500 while a large import is still adding watches",
+    "url": "https://github.com/dgtlmoon/changedetection.io/pull/4765"
   },
   {
     "closedAt": "2026-06-21T19:24:47Z",
@@ -686,7 +910,7 @@
     "url": "https://github.com/erikjuhani/basalt/pull/546"
   },
   {
-    "closedAt": "2026-07-08T19:50:47Z",
+    "closedAt": "2026-07-08T19:50:46Z",
     "createdAt": "2026-07-05T02:51:11Z",
     "isDraft": false,
     "number": 1133,
@@ -742,7 +966,7 @@
     "url": "https://github.com/kputnam/stupidedi/pull/289"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-07-17T07:28:01Z",
     "isDraft": false,
     "number": 292,
@@ -756,7 +980,7 @@
     "url": "https://github.com/kputnam/stupidedi/pull/292"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-07-18T23:16:30Z",
     "isDraft": false,
     "number": 293,
@@ -770,7 +994,7 @@
     "url": "https://github.com/kputnam/stupidedi/pull/293"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "2026-11-23T14:44:25Z",
     "createdAt": "2026-07-01T01:10:37Z",
     "isDraft": false,
     "number": 6280,
@@ -778,13 +1002,13 @@
       "name": "agents",
       "nameWithOwner": "livekit/agents"
     },
-    "state": "open",
-    "status": "open",
+    "state": "closed",
+    "status": "closed",
     "title": "fix(voice): collapse duplicate same-target handoff tool calls",
     "url": "https://github.com/livekit/agents/pull/6280"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-04-29T19:53:23Z",
     "isDraft": false,
     "number": 8199,
@@ -798,7 +1022,7 @@
     "url": "https://github.com/mitmproxy/mitmproxy/pull/8199"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "",
     "createdAt": "2026-04-29T22:32:53Z",
     "isDraft": false,
     "number": 8200,
@@ -854,7 +1078,7 @@
     "url": "https://github.com/nearai/ironclaw/pull/2390"
   },
   {
-    "closedAt": "0001-01-01T00:00:00Z",
+    "closedAt": "2026-11-29T21:48:39Z",
     "createdAt": "2026-07-07T13:54:01Z",
     "isDraft": false,
     "number": 3694,
@@ -862,219 +1086,9 @@
       "name": "stryker-net",
       "nameWithOwner": "stryker-mutator/stryker-net"
     },
-    "state": "open",
-    "status": "open",
+    "state": "merged",
+    "status": "merged",
     "title": "fix(mutator): mutate implicit array creation expressions",
     "url": "https://github.com/stryker-mutator/stryker-net/pull/3694"
-  },
-  {
-    "closedAt": "2026-08-23T15:27:47Z",
-    "createdAt": "2026-08-20T19:11:45Z",
-    "isDraft": false,
-    "number": 16758,
-    "repository": {
-      "name": "OpenHands",
-      "nameWithOwner": "OpenHands/OpenHands"
-    },
-    "state": "merged",
-    "status": "merged",
-    "title": "fix(providers): follow next_page_id so cloud picks surface past the default page size",
-    "url": "https://github.com/OpenHands/OpenHands/pull/16758"
-  },
-  {
-    "closedAt": "2026-08-24T02:30:39Z",
-    "createdAt": "2026-08-23T22:07:48Z",
-    "isDraft": false,
-    "number": 750,
-    "repository": {
-      "name": "docs",
-      "nameWithOwner": "OpenHands/docs"
-    },
-    "state": "merged",
-    "status": "merged",
-    "title": "docs: document issue triage and the ready-for-dev gate",
-    "url": "https://github.com/OpenHands/docs/pull/750"
-  },
-  {
-    "closedAt": "0001-01-01T00:00:00Z",
-    "createdAt": "2026-08-21T00:51:54Z",
-    "isDraft": false,
-    "number": 4565,
-    "repository": {
-      "name": "software-agent-sdk",
-      "nameWithOwner": "OpenHands/software-agent-sdk"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "test(integration): cover triggered skill and path-rule content across condensation",
-    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4565"
-  },
-  {
-    "closedAt": "0001-01-01T00:00:00Z",
-    "createdAt": "2026-08-20T16:53:43Z",
-    "isDraft": false,
-    "number": 43685,
-    "repository": {
-      "name": "opencode",
-      "nameWithOwner": "anomalyco/opencode"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "feat(opencode): configurable timeout for task tool",
-    "url": "https://github.com/anomalyco/opencode/pull/43685"
-  },
-  {
-    "closedAt": "0001-01-01T00:00:00Z",
-    "createdAt": "2026-08-20T16:53:41Z",
-    "isDraft": false,
-    "number": 43684,
-    "repository": {
-      "name": "opencode",
-      "nameWithOwner": "anomalyco/opencode"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "fix(mcp): truncate tool names exceeding 64-char provider limit",
-    "url": "https://github.com/anomalyco/opencode/pull/43684"
-  },
-  {
-    "closedAt": "0001-01-01T00:00:00Z",
-    "createdAt": "2026-08-24T20:58:23Z",
-    "isDraft": false,
-    "number": 757,
-    "repository": {
-      "name": "docs",
-      "nameWithOwner": "OpenHands/docs"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "docs(sdk): document per-call prompt token composition metrics",
-    "url": "https://github.com/OpenHands/docs/pull/757"
-  },
-  {
-    "closedAt": "0001-01-01T00:00:00Z",
-    "createdAt": "2026-08-24T20:59:01Z",
-    "isDraft": false,
-    "number": 4623,
-    "repository": {
-      "name": "software-agent-sdk",
-      "nameWithOwner": "OpenHands/software-agent-sdk"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "feat(sdk): add per-call prompt token composition metrics",
-    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4623"
-  },
-  {
-    "closedAt": "2026-08-28T21:16:23Z",
-    "createdAt": "2026-08-28T15:04:56Z",
-    "isDraft": false,
-    "number": 364,
-    "repository": {
-      "name": "typescript-client",
-      "nameWithOwner": "OpenHands/typescript-client"
-    },
-    "state": "merged",
-    "status": "merged",
-    "title": "ci: grant contents: write to the release-ready caller",
-    "url": "https://github.com/OpenHands/typescript-client/pull/364"
-  },
-  {
-    "closedAt": null,
-    "createdAt": "2026-08-30T22:14:00Z",
-    "isDraft": false,
-    "number": 771,
-    "repository": {
-      "name": "docs",
-      "nameWithOwner": "OpenHands/docs"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "docs(sdk): describe structured MCP results",
-    "url": "https://github.com/OpenHands/docs/pull/771"
-  },
-  {
-    "closedAt": null,
-    "createdAt": "2026-08-30T21:22:36Z",
-    "isDraft": false,
-    "number": 4775,
-    "repository": {
-      "name": "software-agent-sdk",
-      "nameWithOwner": "OpenHands/software-agent-sdk"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "feat(sdk): preserve structured MCP result data",
-    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4775"
-  },
-  {
-    "closedAt": null,
-    "createdAt": "2026-08-26T11:06:04Z",
-    "isDraft": false,
-    "number": 761,
-    "repository": {
-      "name": "docs",
-      "nameWithOwner": "OpenHands/docs"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "docs(sdk): explain per-task LLM profile selection",
-    "url": "https://github.com/OpenHands/docs/pull/761"
-  },
-  {
-    "closedAt": null,
-    "createdAt": "2026-08-28T15:05:03Z",
-    "isDraft": false,
-    "number": 16994,
-    "repository": {
-      "name": "OpenHands",
-      "nameWithOwner": "OpenHands/OpenHands"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "ci: grant contents: write to the release-ready caller",
-    "url": "https://github.com/OpenHands/OpenHands/pull/16994"
-  },
-  {
-    "closedAt": null,
-    "createdAt": "2026-08-30T00:35:19Z",
-    "isDraft": false,
-    "number": 17009,
-    "repository": {
-      "name": "OpenHands",
-      "nameWithOwner": "OpenHands/OpenHands"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "chore: require Node 24 for agent canvas",
-    "url": "https://github.com/OpenHands/OpenHands/pull/17009"
-  },
-  {
-    "closedAt": null,
-    "createdAt": "2026-08-31T16:53:40Z",
-    "isDraft": false,
-    "number": 4796,
-    "repository": {
-      "name": "software-agent-sdk",
-      "nameWithOwner": "OpenHands/software-agent-sdk"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "fix(ci): stop the endpoint audit failing every fork PR",
-    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4796"
-  },
-  {
-    "closedAt": null,
-    "createdAt": "2026-08-31T17:35:18Z",
-    "isDraft": true,
-    "number": 4799,
-    "repository": {
-      "name": "software-agent-sdk",
-      "nameWithOwner": "OpenHands/software-agent-sdk"
-    },
-    "state": "open",
-    "status": "open",
-    "title": "fix(events): use the WebSocket global and drop the ws dependency",
-    "url": "https://github.com/OpenHands/software-agent-sdk/pull/4799"
   }
 ]

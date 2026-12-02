@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open-source contributions · George Larson</title>
-<meta name="description" content="29 fixes merged across twelve projects, more in review. Every one survives a click: OpenHands, n8n, mitmproxy, Charm's Crush, opencode, models.dev, and more.">
+<meta name="description" content="34 fixes merged across fourteen projects, more in review. Every one survives a click: OpenHands, n8n, mitmproxy, Charm's Crush, opencode, models.dev, and more.">
 
 <link rel="icon" href="/favicon.svg">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Open-source contributions · George Larson">
-<meta property="og:description" content="29 fixes merged across twelve projects, more in review. Every one survives a click.">
+<meta property="og:description" content="34 fixes merged across fourteen projects, more in review. Every one survives a click.">
 <meta property="og:url" content="https://georgelarson.me/contributions">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Open-source contributions · George Larson">
-<meta name="twitter:description" content="29 fixes merged across twelve projects, more in review. Every one survives a click.">
+<meta name="twitter:description" content="34 fixes merged across fourteen projects, more in review. Every one survives a click.">
 
 <link rel="preload" href="/fonts/ibm-plex-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/ibm-plex-mono-600.woff2" as="font" type="font/woff2" crossorigin>
@@ -43,7 +43,7 @@
     <h1 class="title reveal">Contributions</h1>
       <p class="stats reveal">
 <!-- contributions:stats:start -->
-        <span><b>29</b> merged</span><span><b>12</b> projects</span><span><b>25</b> in review</span><span><b>4</b> fixed upstream</span>
+        <span><b>34</b> merged</span><span><b>14</b> projects</span><span><b>16</b> in review</span><span><b>6</b> fixed upstream</span>
       <!-- contributions:stats:end -->
       </p>
 
@@ -54,7 +54,7 @@
         triage access, and contributor benefits. The title matters more to me because of who grants
         it: the people building a coding-agent harness, after reviewing my work and collaborating
         with me across their projects.</p>
-        <p>It's an honor. Twenty-one merged contributions across the OpenHands app, software-agent SDK,
+        <p>It's an honor. Twenty-four merged contributions across the OpenHands app, software-agent SDK,
         docs, typescript client, and Agent Canvas are public below and in the
         <a class="lnk" href="https://champions.hub.openhands.dev/">official OpenHands contributor directory</a>.</p>
       </div>
@@ -64,6 +64,26 @@
       <h2 class="label">Merged</h2>
       <ul class="tools">
 <!-- contributions:merged:start -->
+        <li>
+          <div class="name">stryker-net <a class="lnk" href="https://github.com/stryker-mutator/stryker-net/pull/3694">#3694</a> <span class="tag">merged Nov 2026</span></div>
+          <p class="desc">Extends the array-creation mutator to implicit array creation, a syntax shape it previously had no arm for.</p>
+        </li>
+        <li>
+          <div class="name">changedetection.io <a class="lnk" href="https://github.com/dgtlmoon/changedetection.io/pull/4765">#4765</a> <span class="tag">merged Nov 2026</span></div>
+          <p class="desc">A second import with <code>dedupe=true</code> arriving while a large import was still adding watches failed with a 500: the dedupe check walked the watch list while the background thread added to it. Both sides now take the same lock. Back-to-back imports on master returned 500 on 8 of 30; on the branch, 0 of 30, with a unit test that forces the interleaving without relying on timing.</p>
+        </li>
+        <li>
+          <div class="name">OpenHands <a class="lnk" href="https://github.com/OpenHands/OpenHands/pull/16426">#16426</a> <span class="tag">merged Sep 2026</span></div>
+          <p class="desc">Adds a provider&#x27;s whole model catalog as LLM profiles in one pass, instead of one entry at a time.</p>
+        </li>
+        <li>
+          <div class="name">OpenHands <a class="lnk" href="https://github.com/OpenHands/OpenHands/pull/17009">#17009</a> <span class="tag">merged Sep 2026</span></div>
+          <p class="desc">The package declared <code>engines.node &gt;= 22.12</code> while every CI pin builds on 24, so npm handed the published package to a runtime nothing tests, with no <code>EBADENGINE</code> to warn. <code>engines</code> becomes <code>&gt;=24</code>, matching what CI builds.</p>
+        </li>
+        <li>
+          <div class="name">OpenHands <a class="lnk" href="https://github.com/OpenHands/OpenHands/pull/16600">#16600</a> <span class="tag">merged Sep 2026</span></div>
+          <p class="desc">Conversation tags a user applies by hand, a filter bar across the panel, and per-card collapse, so a long conversation list stays navigable instead of scrolling forever.</p>
+        </li>
         <li>
           <div class="name">OpenHands / typescript-client <a class="lnk" href="https://github.com/OpenHands/typescript-client/pull/364">#364</a> <span class="tag">merged Aug 2026</span></div>
           <p class="desc">The <code>release ready</code> gate had never once started: every run ended as <code>startup_failure</code> with no jobs and no logs, because the caller granted <code>contents: read</code> to a reusable workflow whose jobs need <code>contents: write</code>, and GitHub validates called-workflow permissions statically, before anything runs. One grant, and the gate runs. First fork PR merged in this repo.</p>
@@ -189,14 +209,6 @@
       <ul class="tools">
 <!-- contributions:inreview:start -->
         <li>
-          <div class="name">OpenHands / software-agent-sdk <a class="lnk" href="https://github.com/OpenHands/software-agent-sdk/pull/4799">#4799</a></div>
-          <p class="desc">The conversation and bash event clients only checked <code>window.WebSocket</code>, then fell back to <code>require(&#x27;ws&#x27;)</code> — which does not exist in the package&#x27;s ESM build, so Node 22+ reported no WebSocket implementation despite shipping a global. Reads <code>globalThis.WebSocket</code> directly and drops the <code>ws</code> dependency.</p>
-        </li>
-        <li>
-          <div class="name">OpenHands / software-agent-sdk <a class="lnk" href="https://github.com/OpenHands/software-agent-sdk/pull/4796">#4796</a></div>
-          <p class="desc">The endpoint-audit CI check failed on every fork PR: posting the report comment 403s on a fork&#x27;s read-only token, so the job went red before anyone read the audit. The report now always lands in the job summary, and the comment posts only on same-repo PRs.</p>
-        </li>
-        <li>
           <div class="name">OpenHands / docs <a class="lnk" href="https://github.com/OpenHands/docs/pull/771">#771</a></div>
           <p class="desc">Documents the two <code>MCPToolObservation</code> fields from software-agent-sdk #4775: <code>structured_content</code> and <code>result_meta</code> keep an MCP result&#x27;s <code>structuredContent</code> and <code>_meta</code> in the serialized observation, so protocol-aware clients receive what the tool actually returned.</p>
         </li>
@@ -217,10 +229,6 @@
           <p class="desc">The same <code>release ready</code> <code>startup_failure</code> as typescript-client #364, in the monorepo: 100 runs back to 2026-08-07 all died before any job started, invisible in the Actions UI. One <code>contents: write</code> grant in the caller.</p>
         </li>
         <li>
-          <div class="name">OpenHands <a class="lnk" href="https://github.com/OpenHands/OpenHands/pull/17009">#17009</a></div>
-          <p class="desc">The package declared <code>engines.node &gt;= 22.12</code> while every CI pin builds on 24, so npm handed the published package to a runtime nothing tests, with no <code>EBADENGINE</code> to warn. <code>engines</code> becomes <code>&gt;=24</code>, matching what CI builds.</p>
-        </li>
-        <li>
           <div class="name">OpenHands / docs <a class="lnk" href="https://github.com/OpenHands/docs/pull/757">#757</a></div>
           <p class="desc">Documents the offline prompt-composition report from software-agent-sdk #4623: what each component bucket measures, and how to run <code>scripts/prompt_composition_report.py</code> against <code>log_completions</code> output.</p>
         </li>
@@ -229,36 +237,12 @@
           <p class="desc">A skill or path rule fires once per conversation, on an event condensation is allowed to forget, while the &#x27;already activated&#x27; marker persists and is never cleared. After condensation the guidance can be gone from everything the model sees while state still reports it active. Two end-to-end cases run the whole scenario so the intended lifecycle gets settled against observed behavior rather than a reading of the code. #4623: an offline prompt-composition report, <code>scripts/prompt_composition_report.py</code>, that ingests <code>log_completions</code> output and shows what each LLM call&#x27;s prompt is made of (system prompt, tool schemas, history, latest message), as a per-call breakdown plus a text chart.</p>
         </li>
         <li>
-          <div class="name">opencode <a class="lnk" href="https://github.com/anomalyco/opencode/pull/43685">#43685</a></div>
-          <p class="desc">The Task tool awaited its subagent prompt with no timeout, so a stalled subagent (provider hang, SSE keepalives with no content) hung the parent session with it. Adds an optional <code>timeout</code> parameter with a 10-minute default, an env-var override, and <code>timeout: 0</code> to wait indefinitely. When it fires the subagent is cancelled and the tool returns a <code>&lt;task_error&gt;</code> block carrying the task id for a retry.</p>
-        </li>
-        <li>
-          <div class="name">opencode <a class="lnk" href="https://github.com/anomalyco/opencode/pull/43684">#43684</a></div>
-          <p class="desc">OpenAI&#x27;s tool-use API rejects function names over 64 characters, so a long MCP server and tool name made the provider return 400 and opencode silently stopped processing. Truncates over-long names to a readable prefix plus a stable hash suffix, so two tools that would otherwise collide stay distinct, and warns instead of dropping one silently.</p>
-        </li>
-        <li>
-          <div class="name">OpenHands <a class="lnk" href="https://github.com/OpenHands/OpenHands/pull/16426">#16426</a></div>
-          <p class="desc">Adds a provider&#x27;s whole model catalog as LLM profiles in one pass, instead of one entry at a time.</p>
-        </li>
-        <li>
           <div class="name">OpenHands / software-agent-sdk <a class="lnk" href="https://github.com/OpenHands/software-agent-sdk/pull/4557">#4557</a></div>
           <p class="desc">A per-conversation deny-list for sub-agents, enforced at the spawn site rather than by hiding the option, so an agent that already knows a disabled agent&#x27;s name still cannot delegate to it. Issue #4556.</p>
         </li>
         <li>
-          <div class="name">OpenHands <a class="lnk" href="https://github.com/OpenHands/OpenHands/pull/16600">#16600</a></div>
-          <p class="desc">Conversation tags a user applies by hand, a filter bar across the panel, and per-card collapse, so a long conversation list stays navigable instead of scrolling forever.</p>
-        </li>
-        <li>
-          <div class="name">livekit / agents <a class="lnk" href="https://github.com/livekit/agents/pull/6280">#6280</a></div>
-          <p class="desc">A fix so a duplicate same-target handoff tool call in one turn no longer reads as ambiguous and aborts the agent switch.</p>
-        </li>
-        <li>
           <div class="name">open-instruct <a class="lnk" href="https://github.com/allenai/open-instruct/pull/1751">#1751</a></div>
           <p class="desc">A <code>--launcher</code> flag so non-Ai2 users can run the training launcher locally without a Beaker cluster account.</p>
-        </li>
-        <li>
-          <div class="name">stryker-net <a class="lnk" href="https://github.com/stryker-mutator/stryker-net/pull/3694">#3694</a></div>
-          <p class="desc">Extends the array-creation mutator to implicit array creation, a syntax shape it previously had no arm for.</p>
         </li>
         <li>
           <div class="name">stupidedi <a class="lnk" href="https://github.com/kputnam/stupidedi/pull/292">#292</a>, <a class="lnk" href="https://github.com/kputnam/stupidedi/pull/293">#293</a></div>
@@ -280,6 +264,14 @@
       <h2 class="label">Fixed upstream</h2>
       <ul class="tools">
 <!-- contributions:credited:start -->
+        <li>
+          <div class="name">OpenHands / software-agent-sdk <a class="lnk" href="https://github.com/OpenHands/software-agent-sdk/pull/4799">#4799</a> <span class="tag">fixed upstream in <a class="lnk" href="https://github.com/OpenHands/software-agent-sdk/pull/5769">#5769</a></span></div>
+          <p class="desc">The conversation and bash event clients only checked <code>window.WebSocket</code>, then fell back to <code>require(&#x27;ws&#x27;)</code> — which does not exist in the package&#x27;s ESM build, so Node 22+ reported no WebSocket implementation despite shipping a global. Reads <code>globalThis.WebSocket</code> directly and drops the <code>ws</code> dependency. Closed in favor of #5769, which fixed the same issues.</p>
+        </li>
+        <li>
+          <div class="name">OpenHands / software-agent-sdk <a class="lnk" href="https://github.com/OpenHands/software-agent-sdk/pull/4796">#4796</a> <span class="tag">fixed upstream in <a class="lnk" href="https://github.com/OpenHands/software-agent-sdk/pull/4825">#4825</a></span></div>
+          <p class="desc">The endpoint-audit CI check failed on every fork PR: posting the report comment 403s on a fork&#x27;s read-only token, so the job went red before anyone read the audit. The report now always lands in the job summary, and the comment posts only on same-repo PRs. Closed in favor of #4825, which fixed the same fork failure by dropping the comment.</p>
+        </li>
         <li>
           <div class="name">n8n <a class="lnk" href="https://github.com/n8n-io/n8n/pull/29516">#29516</a> <span class="tag">shipped in <a class="lnk" href="https://github.com/n8n-io/n8n/pull/35456">#35456</a></span></div>
           <p class="desc">A per-runner consecutive-timeout counter that detects and recovers stuck task-runner channels, cutting detection from hours to about six seconds. The PR predated a rework of the same <code>acceptOffer</code> path, so a maintainer re-implemented the idea on current master and credited the diagnosis by name. Shipped to the 2.33 and 2.34 release lines. <a class="lnk" href="/n8n">The full hunt &rarr;</a></p>

@@ -38,20 +38,20 @@ class MergedSectionTests(unittest.TestCase):
 
     def test_merged_entry_count(self):
         html = bc.render_merged_html(self.cur)
-        self.assertEqual(html.count("<li>"), 29)
+        self.assertEqual(html.count("<li>"), 34)
 
     def test_sorted_newest_first(self):
         numbers = bc.merged_numbers_in_order(self.cur)
         self.assertEqual(
             numbers,
-            [364, 16439, 16441, 16279, 16280, 750, 16758, 16656, 16145, 4536, 4526, 4482, 16534, 16311, 16272, 16239,
+            [3694, 4765, 16426, 17009, 16600, 364, 16439, 16441, 16279, 16280, 750, 16758, 16656, 16145, 4536, 4526, 4482, 16534, 16311, 16272, 16239,
              4150, 16152, 1844, 289, 288, 1368, 1133, 1134, 1434, 564, 475, 4748,
              164],
         )
 
     def test_every_receipt_present(self):
         html = bc.render_merged_html(self.cur)
-        for n in (364, 16439, 16441, 16279, 16280, 750, 16758, 16656, 16145, 4536, 4526, 4482, 16534, 16311, 16272,
+        for n in (3694, 4765, 16426, 17009, 16600, 364, 16439, 16441, 16279, 16280, 750, 16758, 16656, 16145, 4536, 4526, 4482, 16534, 16311, 16272,
                   16239, 4150, 16152, 1844, 289, 288, 1368, 1133, 1134, 1434, 564,
                   475, 4748, 164):
             self.assertIn(f"#{n}", html)
@@ -59,7 +59,7 @@ class MergedSectionTests(unittest.TestCase):
     def test_first_entry_is_newest(self):
         html = bc.render_merged_html(self.cur)
         first = html.split("<li>", 1)[1]
-        self.assertIn("#364", first)
+        self.assertIn("#3694", first)
 
 
 class HeadlineTests(unittest.TestCase):
@@ -68,13 +68,13 @@ class HeadlineTests(unittest.TestCase):
 
     def test_counts(self):
         n_fixes, n_projects, sentence = bc.headline(self.cur)
-        self.assertEqual(n_fixes, 29)
-        self.assertEqual(n_projects, 12)
+        self.assertEqual(n_fixes, 34)
+        self.assertEqual(n_projects, 14)
 
     def test_sentence_spelled_out(self):
         _, _, sentence = bc.headline(self.cur)
-        self.assertIn("29", sentence)
-        self.assertIn("twelve", sentence)
+        self.assertIn("34", sentence)
+        self.assertIn("fourteen", sentence)
 
 
 class InReviewTests(unittest.TestCase):
@@ -89,9 +89,8 @@ class InReviewTests(unittest.TestCase):
         # it alone would keep passing while a newly-curated group went unchecked
         for repo in (
             "OpenHands/OpenHands", "OpenHands/docs",
-            "OpenHands/software-agent-sdk", "anomalyco/opencode",
-            "livekit/agents", "allenai/open-instruct",
-            "stryker-mutator/stryker-net", "kputnam/stupidedi",
+            "OpenHands/software-agent-sdk", "allenai/open-instruct",
+            "kputnam/stupidedi",
             "mitmproxy/mitmproxy", "charmbracelet/crush",
         ):
             self.assertIn(repo, html)
@@ -104,7 +103,7 @@ class InReviewTests(unittest.TestCase):
     def test_draft_tag_sourced_from_live_isdraft(self):
         # draft status is live state from gh, NOT a yaml field — driven by the
         # `drafts` set passed in (so it stays correct when a PR is marked ready).
-        with_tag = bc.render_inreview_html(self.cur, drafts={("stryker-mutator/stryker-net", 3694)})
+        with_tag = bc.render_inreview_html(self.cur, drafts={("mitmproxy/mitmproxy", 8199)})
         self.assertIn('<span class="tag">draft</span>', with_tag)
         without = bc.render_inreview_html(self.cur, drafts=set())
         self.assertNotIn('<span class="tag">draft</span>', without)

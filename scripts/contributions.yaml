@@ -13,6 +13,11 @@
 # --- Merged receipts (authoritative; the portfolio count draws from this set) ---
 # Generator sorts by `merged` date descending. `merged` = GitHub merge date.
 merged:
+  - {repo: OpenHands/OpenHands, number: 17009, merged: 2026-09-09, name: OpenHands, desc: "The package declared `engines.node >= 22.12` while every CI pin builds on 24, so npm handed the published package to a runtime nothing tests, with no `EBADENGINE` to warn. `engines` becomes `>=24`, matching what CI builds."}
+  - {repo: OpenHands/OpenHands, number: 16426, merged: 2026-09-26, name: OpenHands, desc: "Adds a provider's whole model catalog as LLM profiles in one pass, instead of one entry at a time."}
+  - {repo: OpenHands/OpenHands, number: 16600, merged: 2026-09-02, name: OpenHands, desc: "Conversation tags a user applies by hand, a filter bar across the panel, and per-card collapse, so a long conversation list stays navigable instead of scrolling forever."}
+  - {repo: stryker-mutator/stryker-net, number: 3694, merged: 2026-11-29, name: stryker-net, desc: "Extends the array-creation mutator to implicit array creation, a syntax shape it previously had no arm for."}
+  - {repo: dgtlmoon/changedetection.io, number: 4765, merged: 2026-11-23, name: changedetection.io, desc: "A second import with `dedupe=true` arriving while a large import was still adding watches failed with a 500: the dedupe check walked the watch list while the background thread added to it. Both sides now take the same lock. Back-to-back imports on master returned 500 on 8 of 30; on the branch, 0 of 30, with a unit test that forces the interleaving without relying on timing."}
   - {repo: OpenHands/typescript-client, number: 364, merged: 2026-08-28, name: "OpenHands / typescript-client", desc: "The `release ready` gate had never once started: every run ended as `startup_failure` with no jobs and no logs, because the caller granted `contents: read` to a reusable workflow whose jobs need `contents: write`, and GitHub validates called-workflow permissions statically, before anything runs. One grant, and the gate runs. First fork PR merged in this repo."}
   - {repo: OpenHands/OpenHands, number: 16439, merged: 2026-08-28, name: OpenHands, desc: "Re-derives the active model stamp from event history so a dropped socket stops leaving the readout disagreeing with the model the agent is using."}
   - {repo: OpenHands/OpenHands, number: 16441, merged: 2026-08-24, name: OpenHands, desc: "Exposes the SDK's existing LLM-switching toggle in Agent settings, so users can stop an agent from moving itself to another model under a confirmation policy that never asks."}
@@ -49,14 +54,6 @@ merged:
 # PR whose repo+number isn't covered here, and any number here that's no longer
 # open in gh (it merged or closed).
 in_review:
-  - repo: OpenHands/software-agent-sdk
-    name: "OpenHands / software-agent-sdk"
-    numbers: [4799]
-    desc: "The conversation and bash event clients only checked `window.WebSocket`, then fell back to `require('ws')` — which does not exist in the package's ESM build, so Node 22+ reported no WebSocket implementation despite shipping a global. Reads `globalThis.WebSocket` directly and drops the `ws` dependency."
-  - repo: OpenHands/software-agent-sdk
-    name: "OpenHands / software-agent-sdk"
-    numbers: [4796]
-    desc: "The endpoint-audit CI check failed on every fork PR: posting the report comment 403s on a fork's read-only token, so the job went red before anyone read the audit. The report now always lands in the job summary, and the comment posts only on same-repo PRs."
   - repo: OpenHands/docs
     name: OpenHands / docs
     numbers: [771]
@@ -77,10 +74,6 @@ in_review:
     name: OpenHands
     numbers: [16994]
     desc: "The same `release ready` `startup_failure` as typescript-client #364, in the monorepo: 100 runs back to 2026-08-07 all died before any job started, invisible in the Actions UI. One `contents: write` grant in the caller."
-  - repo: OpenHands/OpenHands
-    name: OpenHands
-    numbers: [17009]
-    desc: "The package declared `engines.node >= 22.12` while every CI pin builds on 24, so npm handed the published package to a runtime nothing tests, with no `EBADENGINE` to warn. `engines` becomes `>=24`, matching what CI builds."
   - repo: OpenHands/docs
     name: OpenHands / docs
     numbers: [757]
@@ -89,38 +82,14 @@ in_review:
     name: "OpenHands / software-agent-sdk"
     numbers: [4565, 4623]
     desc: "A skill or path rule fires once per conversation, on an event condensation is allowed to forget, while the 'already activated' marker persists and is never cleared. After condensation the guidance can be gone from everything the model sees while state still reports it active. Two end-to-end cases run the whole scenario so the intended lifecycle gets settled against observed behavior rather than a reading of the code. #4623: an offline prompt-composition report, `scripts/prompt_composition_report.py`, that ingests `log_completions` output and shows what each LLM call's prompt is made of (system prompt, tool schemas, history, latest message), as a per-call breakdown plus a text chart."
-  - repo: anomalyco/opencode
-    name: opencode
-    numbers: [43685]
-    desc: "The Task tool awaited its subagent prompt with no timeout, so a stalled subagent (provider hang, SSE keepalives with no content) hung the parent session with it. Adds an optional `timeout` parameter with a 10-minute default, an env-var override, and `timeout: 0` to wait indefinitely. When it fires the subagent is cancelled and the tool returns a `<task_error>` block carrying the task id for a retry."
-  - repo: anomalyco/opencode
-    name: opencode
-    numbers: [43684]
-    desc: "OpenAI's tool-use API rejects function names over 64 characters, so a long MCP server and tool name made the provider return 400 and opencode silently stopped processing. Truncates over-long names to a readable prefix plus a stable hash suffix, so two tools that would otherwise collide stay distinct, and warns instead of dropping one silently."
-  - repo: OpenHands/OpenHands
-    name: OpenHands
-    numbers: [16426]
-    desc: "Adds a provider's whole model catalog as LLM profiles in one pass, instead of one entry at a time."
   - repo: OpenHands/software-agent-sdk
     name: "OpenHands / software-agent-sdk"
     numbers: [4557]
     desc: "A per-conversation deny-list for sub-agents, enforced at the spawn site rather than by hiding the option, so an agent that already knows a disabled agent's name still cannot delegate to it. Issue #4556."
-  - repo: OpenHands/OpenHands
-    name: OpenHands
-    numbers: [16600]
-    desc: "Conversation tags a user applies by hand, a filter bar across the panel, and per-card collapse, so a long conversation list stays navigable instead of scrolling forever."
-  - repo: livekit/agents
-    name: "livekit / agents"
-    numbers: [6280]
-    desc: "A fix so a duplicate same-target handoff tool call in one turn no longer reads as ambiguous and aborts the agent switch."
   - repo: allenai/open-instruct
     name: open-instruct
     numbers: [1751]
     desc: "A `--launcher` flag so non-Ai2 users can run the training launcher locally without a Beaker cluster account."
-  - repo: stryker-mutator/stryker-net
-    name: stryker-net
-    numbers: [3694]
-    desc: "Extends the array-creation mutator to implicit array creation, a syntax shape it previously had no arm for."
   - repo: kputnam/stupidedi
     name: stupidedi
     numbers: [292, 293]
@@ -160,6 +129,16 @@ in_review:
 # with no upstream landing (CLA machinery that never unstuck, maintainer scope
 # calls, stale-bot expiry, ones George withdrew himself) stay off the page.
 credited:
+  - repo: OpenHands/software-agent-sdk
+    number: 4799
+    fixed_upstream: 5769
+    name: "OpenHands / software-agent-sdk"
+    desc: "The conversation and bash event clients only checked `window.WebSocket`, then fell back to `require('ws')` — which does not exist in the package's ESM build, so Node 22+ reported no WebSocket implementation despite shipping a global. Reads `globalThis.WebSocket` directly and drops the `ws` dependency. Closed in favor of #5769, which fixed the same issues."
+  - repo: OpenHands/software-agent-sdk
+    number: 4796
+    fixed_upstream: 4825
+    name: "OpenHands / software-agent-sdk"
+    desc: "The endpoint-audit CI check failed on every fork PR: posting the report comment 403s on a fork's read-only token, so the job went red before anyone read the audit. The report now always lands in the job summary, and the comment posts only on same-repo PRs. Closed in favor of #4825, which fixed the same fork failure by dropping the comment."
   - repo: n8n-io/n8n
     number: 29516
     shipped_in: 35456
