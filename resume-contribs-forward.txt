@@ -17,7 +17,7 @@ Behind the contribution run: 25 years building and operating production software
 OPEN SOURCE CONTRIBUTIONS
 Every entry links a merged pull request. Full record with receipts: georgelarson.me/contributions
 
-OpenHands app (12 merged)
+OpenHands app (15 merged)
 - Context-window usage meter, usage drawer, and manual compaction, replacing the old metrics modal (#16311); the ring track drawn from the right token (#16534).
 - Linux desktop installer build: a CI lane mirroring the macOS and Windows builds, plus the four-line maintainer field without which the deb cannot build at all (#16656).
 - SIGHUP handling across all three dev launchers, so a closed terminal or multiplexer stops orphaning services, ports, and stale conversation leases (#16239, #16279, #16280).
@@ -25,6 +25,7 @@ OpenHands app (12 merged)
 - Cloud provider picker follows the pagination cursor, so all 135 providers surface past the default page cut (#16758).
 - LLM-switching toggle exposed in Agent settings (#16441); active-model stamp re-derived from event history after a dropped socket (#16439).
 - Mock-LLM end-to-end stack shuts down gracefully instead of leaking six processes and four bound ports (#16152); runtime state ignored at the .tmp/ root (#16272).
+- A provider's whole model catalog added as LLM profiles in one pass (#16426); hand-applied conversation tags with a filter bar (#16600); the Node version requirement matched to what CI builds (#17009).
 
 OpenHands software-agent SDK, docs, clients (9 merged)
 - Boundary tests for events_to_messages, the event-log to messages[] projection, which exposed and fixed a live defect dropping reasoning items from re-batched parallel tool calls (#4526).
@@ -34,7 +35,9 @@ OpenHands software-agent SDK, docs, clients (9 merged)
 - The issue-triage and ready-for-dev gate page, so contributors stop learning the gate by failing CI (docs #750).
 - Release-gate permission fix, the first fork PR merged in the typescript-client repo's history (#364).
 
-Beyond OpenHands (8 merged)
+Beyond OpenHands (10 merged)
+- stryker-mutator/stryker-net #3694: extended the array-creation mutator to implicit array creation.
+- dgtlmoon/changedetection.io #4765: fixed a race that made a deduplicated import fail with a 500 while another import was still adding watches.
 - juspay/neurolink #1134: system messages moved to the AI SDK generateText system option; shipped in v9.82.0 on npm.
 - ferriskey/ferriskey #1133: RFC 8693 TokenExchange grant type and domain value objects for the Rust auth server.
 - kputnam/stupidedi #288, #289: re-enabled three X12 4010 EDI transaction sets (PO850, AR943, RE944) whose autoload had been off after the segment definitions outgrew their element lists.
@@ -46,9 +49,8 @@ In review
 - software-agent-sdk #4775 + docs #771: preserve structured MCP result data (structuredContent and result _meta) through the observation boundary, the contract protocol-aware clients build on.
 - software-agent-sdk #4623: an offline prompt-composition report (scripts/prompt_composition_report.py) that ingests log_completions output and breaks each LLM call's prompt into system, tool-schema, history, and latest-message buckets, with a text chart.
 - mitmproxy #8199, #8200: Flow.kill() resume-event and KillInjected fixes so teardown closes the client connection and disconnects in-transit flows.
-- livekit/agents #6280: duplicate same-target handoff tool call no longer reads as ambiguous and aborts the agent switch.
 - charmbracelet/crush #2749, #2750: LSP score-based client selection and single-file-server handling.
-- stryker-mutator/stryker-net #3694, allenai/open-instruct #1751, kputnam/stupidedi #292, #293, sst/opencode #43684, #43685.
+- allenai/open-instruct #1751, kputnam/stupidedi #292, #293.
 
 Fixed upstream (idea shipped under someone else's commit)
 - n8n #29516: per-runner consecutive-timeout counter for stuck task-runner detection, cutting detection from hours to about six seconds. A maintainer re-implemented the idea and credited the diagnosis by name in merged #35456.
@@ -64,7 +66,7 @@ SYSTEMS PROJECTS
 - Agent mesh (Zig + Rust): a multi-node Agent Zero deployment with agent-to-agent routing, dedicated chat and utility models, and per-node project isolation.
 - venicecode (TypeScript, 2025, archived 2026): a fork of sst/opencode made Venice.ai-compatible in the platform's early days, when its endpoints worked with none of the major coding tools. Carried compatibility tests for provider-specific reasoning and tool-call shapes.
 - pgh-hospital-prices: compares what Pittsburgh hospitals charge for the same procedure, built over the federal hospital price-transparency files: corpus, query grammar, and a public dashboard at prices.georgelarson.me.
-- deep-research-privacy (45 stars, TypeScript): a standalone privacy-first AI research tool with an iterative search-and-synthesis pipeline: Brave Search, zero data collection, parallel queries with cited output.
+- deep-research-privacy (51 stars, TypeScript): a standalone privacy-first AI research tool with an iterative search-and-synthesis pipeline: Brave Search, zero data collection, parallel queries with cited output.
 - venice-dev-tools (TypeScript, npm-published) and venice-ai-php (2025-2026, archived): OpenAI-compatible SDKs for the Venice AI API.
 - llm-showdown: an evaluation rig benchmarking 15+ coding models on a $25 VPS with an iterative agent loop; publishes per-round results.
 
@@ -99,7 +101,7 @@ Maintenance and Automation Technician, T. Marzetti Company (2000 to 2004)
 Earlier Career (1990s to 2000s)
 - Software developer and webmaster for non-profit organizations.
 - Built custom C++ modules for Major BBS and kept one of the first internet-connected BBS systems alive.
-- Contract development for Daifuku USA on material-handling support systems; paid programming and database work 1994 to 2000.
+- Contract development for Daifuku USA on material-handling support systems; paid programming and database work as a teenager.
 
 TECHNICAL SKILLS
 Languages: PHP, JavaScript, SQL, Bash, Python, Go, Rust, TypeScript, C#, Perl, Zig, C++
@@ -109,11 +111,10 @@ Coding-agent tooling: operational across 10 coding-agent CLIs (Claude Code, open
 Databases and Web: MySQL, PostgreSQL, Qdrant, WordPress, Redmine, Gitea, Wiki.js
 Infrastructure: Linux, Apache, Nginx, Caddy, IIS, VMware ESXi, Datto, Cisco Meraki, SonicWall, pfSense, CrowdSec, Let's Encrypt/ACME, Cloudflare
 Cloud: AWS, Azure, Linode, Rackspace, Google Cloud, Proxmox
-Security and Identity: Authentik, HashiCorp Vault, HostedScan, OWASP ZAP, Nikto, SSL/TLS, iptables, UFW, fail2ban, DMARC/SPF/DKIM, zero-trust network design
+Security and Identity: Authentik, HashiCorp Vault, HostedScan, OWASP ZAP, Nikto, SSL/TLS, iptables, UFW, fail2ban, DMARC/SPF/DKIM
 Systems and Networking: TCP/IP analysis, packet capture, PLC programming, industrial controls
 Collaboration: Agile, Scrum, Kanban, Redmine, Zammad, GitLab
 
 EDUCATION AND PROFESSIONAL DEVELOPMENT
 - Self-taught from C++ books as a teenager; built BBS modules in production before college.
-- Currently studying Stanford CS336, Language Modeling from Scratch (2025).
-- Continuous coursework across systems engineering, network security, database internals, and cloud architecture (Coursera, MIT OpenCourseWare, vendor certification programs).
+- Continuous coursework across systems engineering, network security, database internals, and cloud architecture (Coursera, MIT OpenCourseWare).
