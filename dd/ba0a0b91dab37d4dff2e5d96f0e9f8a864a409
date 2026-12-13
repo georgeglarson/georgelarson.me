@@ -1,0 +1,19 @@
+_redirects
+  s_c1c5535fbd7317::t_0baa92d7d0868e 14-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ddba0a0b91dab37d4dff2e5d96f0e9f8a864a409",
+  "prompts": {},
+  "sessions": {
+    "s_c1c5535fbd7317": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bf4868a-d6ab-4a1c-9965-3e40cb20b1e9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "George Larson <george.g.larson@gmail.com>"
+    }
+  }
+}
