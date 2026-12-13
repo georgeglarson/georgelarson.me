@@ -93,7 +93,7 @@ wiregraph (Rust, 2026 to Present)
 - GPU-rendered network traffic visualizer. Hosts as nodes, flows as edges, real-time topology view of a live capture session.
 
 rust-connect (Rust, 2026 to Present)
-- Desktop-agnostic KDE Connect reimplementation, API-first, pairing with the stock KDE Connect Android app with no KDE or GNOME dependencies. Feature-complete against the reference implementations; v0.1.0 released with deb packages.
+- Desktop-agnostic KDE Connect reimplementation, API-first, pairing with the stock KDE Connect Android app with no KDE or GNOME dependencies. v0.4.0 released with deb packages.
 
 pgh-hospital-prices (Go, 2026)
 - Compares what Pittsburgh hospitals charge for the same procedure, built over the federal hospital price-transparency files: corpus, query grammar, and a public dashboard at prices.georgelarson.me.

@@ -78,7 +78,7 @@ Fixed upstream (idea shipped under someone else's commit)
 
 Systems projects (creator / maintainer)
 - Agent Canvas extensions (JavaScript, OpenHands): two Canvas Extensions for the OpenHands agent stack. agent-canvas-subagent-monitor watches parallel task-tool subagent calls in a live conversation; agent-canvas-usage-explorer makes recorded LLM usage inspectable across runs.
-- rust-connect (Rust): desktop-agnostic KDE Connect reimplementation, API-first, pairing with the stock KDE Connect Android app with no KDE or GNOME dependencies. Feature-complete against the reference implementations; v0.1.0 released with deb packages.
+- rust-connect (Rust): desktop-agnostic KDE Connect reimplementation, API-first, pairing with the stock KDE Connect Android app with no KDE or GNOME dependencies. v0.4.0 released with deb packages.
 - pgh-hospital-prices (Go): compares what Pittsburgh hospitals charge for the same procedure, built over the federal hospital price-transparency files: corpus, query grammar, and a public dashboard at prices.georgelarson.me.
 - netgrep (Rust): modern replacement for ngrep. Live packet capture and pcap analysis with TCP stream reassembly, TLS 1.2/1.3 decryption, HTTP/2 and DNS parsing, and an interactive terminal UI. Keeps ngrep-compatible flags; outputs text, JSON, hex, or pcap.
 - termshark (Go): modernized terminal UI for Wireshark/tshark. Refactored architecture, improved test coverage, Go 1.22+ idioms, and an experimental web interface.
