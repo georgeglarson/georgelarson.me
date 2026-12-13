@@ -1,0 +1,19 @@
+build-resume.sh
+  s_c1c5535fbd7317::t_b2b8a43c6e8145 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "fabd408eba562850368bc666a8ca840e04f82d10",
+  "prompts": {},
+  "sessions": {
+    "s_c1c5535fbd7317": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bf4868a-d6ab-4a1c-9965-3e40cb20b1e9",
+        "model": "unknown"
+      },
+      "human_author": "George Larson <george.g.larson@gmail.com>"
+    }
+  }
+}
