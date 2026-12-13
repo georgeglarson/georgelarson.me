@@ -11,3 +11,6 @@
 /ask.html       /resume    301
 /schedule       /#contact  301
 /schedule.html  /#contact  301
+# Old one-off résumés, removed 2026-12-13.
+/resume-root.txt  /resume.txt  301
+/resume-snout.txt /resume.txt  301
