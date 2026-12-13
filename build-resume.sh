@@ -34,7 +34,7 @@ li { margin: 0.5px 0; }
 p { margin: 1.5px 0; }
 CSS
 
-pandoc "$md" --from markdown+autolink_bare_uris --to html5 --standalone --metadata title="" --css "$css" -o "$html"
+pandoc "$md" --from markdown+autolink_bare_uris+hard_line_breaks --to html5 --standalone --metadata title="" --css "$css" -o "$html"
 # Chrome, because Fedora's wkhtmltopdf ignores its scaling flags and shrinks the page to about a third.
 profile="$(mktemp -d)"
 trap 'rm -rf "$md" "$html" "$css" "$profile"' EXIT
