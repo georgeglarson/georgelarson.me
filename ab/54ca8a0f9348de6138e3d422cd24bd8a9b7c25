@@ -1,0 +1,23 @@
+resume-contribs-forward.txt
+  s_c1c5535fbd7317::t_24ffdd04682169 61
+resume-ic-ai-engineer.txt
+  s_c1c5535fbd7317::t_34f81b49d4d403 81
+resume.txt
+  s_c1c5535fbd7317::t_e0c18262bed80e 96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ab54ca8a0f9348de6138e3d422cd24bd8a9b7c25",
+  "prompts": {},
+  "sessions": {
+    "s_c1c5535fbd7317": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bf4868a-d6ab-4a1c-9965-3e40cb20b1e9",
+        "model": "unknown"
+      },
+      "human_author": "George Larson <george.g.larson@gmail.com>"
+    }
+  }
+}
