@@ -78,7 +78,7 @@ Senior Software Engineer & Director of Technology, FM Expressions (2018 to March
 - Improved database performance 93% and drove critical systems to 99% uptime; cut MySQL slow-query volume 96% to accelerate incident response.
 - Built a knowledge-management platform (Wiki.js, Gitea, Qdrant, ETL pipelines) capturing production logs, transcripts, and operator notes for real-time search.
 - Hardened hybrid infrastructure: Authentik SSO, HashiCorp Vault, automated TLS, firewall hardening, DMARC/SPF/DKIM enforcement at p=reject (1.5M emails/month, 99.48% compliance), and HostedScan/OWASP ZAP sweeps across 36 public assets holding critical/high findings at zero.
-- Built and operated integrations across the print and fulfillment vendor stack, ecommerce platforms (Shopify, Magento), and marketing tooling (HubSpot, Power BI), so the production floor, order pipeline, and analytics layer share one data model.
+- Built and operated integrations across the print and fulfillment vendor stack, ecommerce (the homegrown store, later Shopify), and marketing tooling (HubSpot, Power BI), so the production floor, order pipeline, and analytics layer share one data model.
 - Took over and ran Printro, FM's own C# SaaS platform for ordering heat transfers; developed Dashboard, the PHP and JavaScript system the whole operation ran on; integrated EFI Pace and Aptean Impress; and wrote the C# integration to VivX for templated print-ready art.
 
 Senior Software Engineer and Manager, Universal SmartComp (2009 to 2016)
